@@ -63,9 +63,12 @@ Technical toolkit
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" alt="JavaScript"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
   <img src="https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white" alt="Xcode"/>
+
+  
 **************  
 </p>What I'm working toward
 **************
+
 - Designing and shipping independent games across the VCJ27 series.
 - Developing NeuroJourney as a family of purposeful educational games.
 - Deepening my experience in iOS and software development.
