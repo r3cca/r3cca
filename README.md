@@ -67,6 +67,7 @@ Technical toolkit
   
 **************  
 </p>What I'm working toward
+
 **************
 
 - Designing and shipping independent games across the VCJ27 series.
